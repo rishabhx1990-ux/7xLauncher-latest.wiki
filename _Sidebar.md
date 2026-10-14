@@ -1,0 +1,22 @@
+📚 7xLauncher Wiki
+
+- 🏠 Home
+- 🚀 Introduction
+- ✨ Features
+- 📥 Installation Guide
+- 🎮 Getting Started
+- ⚙️ Configuration
+- 🧱 Minecraft Versions
+- ☕ Java Runtime
+- 🎨 Graphics & Renderer
+- 🎮 Controls & Keybindings
+- 🧩 Mods & Mod Loaders
+- 📂 Game Directory
+- 🛠️ Troubleshooting
+- ❓ Frequently Asked Questions
+- 🔄 Updates & Releases
+- 🐛 Bug Reports
+- 🤝 Contributing
+- 💖 Credits & Acknowledgements
+- 🔗 Official Website
+- 💻 GitHub Repository
